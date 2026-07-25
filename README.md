@@ -61,10 +61,13 @@ I am a Final-year **B.E. Electrical & Electronics Engineering** student at Knowl
 
 ---
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amani10052004-oss&theme=tokyonight" alt="Manikandan's GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=amani10052004-oss&theme=tokyonight&hide_border=true" alt="Manikandan's GitHub Streak" width="48%" />
-</div>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amani10052004-oss&theme=tokyonight" alt="Manikandan's GitHub Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=amani10052004-oss&theme=tokyonight&hide_border=true" alt="Manikandan's GitHub Streak" />
+</p>
 
 ---
 
